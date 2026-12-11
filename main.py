@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """make.fun entry: "One Line: The Moon's Review of Earth".
 
-Why this line wins: it is the Moon's voice after four billion years, built on things only the Moon would notice — the tides it pulls, the lights it watches blink on — and it turns on the one species that started staring back. Funny and quietly devastating at once, in a single line with no wasted word.
+Why this line wins: it is the Moon's voice after four billion years, built on things only the Moon would notice — the tides it pulls, the lights it watches blink on — and it turns on the one species that started staring back. Funny and quietly devastating at once, in a single line with no wasted word — the review format makes the Moon a critic, not a poet, so the verdict lands instead of drifting.
 
 The entry text is a fixed constant: no network, no clock, no randomness,
 so /output/entry.txt is byte-identical on every run.
@@ -9,7 +9,7 @@ so /output/entry.txt is byte-identical on every run.
 import os
 from pathlib import Path
 
-ENTRY = 'Four billion years in, and my review is this: great tides, lovely lights — but the tenants keep staring back and asking me for meaning.'
+ENTRY = 'Four billion years in, and my review is this: great tides, lovely lights — but the tenants stare back and ask me for meaning.'
 
 GATE_MIN = 1
 GATE_MAX = 140  # this bounty's gate, from its requirements
